@@ -5,6 +5,7 @@ from lutris.exceptions import MissingGameExecutableError
 from lutris.runners.runner import Runner
 from lutris.util import system
 
+
 # TODO: add PC Engine, SMS/Game Gear, and WonderSwan (Color)
 class mesen(Runner):
     human_name = _("Mesen")

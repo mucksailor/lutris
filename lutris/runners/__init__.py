@@ -8,6 +8,7 @@ __all__ = [
     "duckstation",
     "easyrpg",
     "flatpak",
+    "flycast",
     "fsuae",
     "hatari",
     "jzintv",
