@@ -15,6 +15,7 @@ __all__ = [
     "linux",
     "mame",
     "mednafen",
+    "mesen",
     "mupen64plus",
     "o2em",
     "osmose",
